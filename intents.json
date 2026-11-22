@@ -1,0 +1,148 @@
+{
+  "intents": [
+    {
+      "tag": "greeting",
+      "patterns": [
+        "hello",
+        "hi",
+        "hey",
+        "good morning",
+        "good evening",
+        "hello there",
+        "hi support",
+        "hey there",
+        "good afternoon",
+        "hello customer service"
+      ],
+      "response": "Hello! I can help with order tracking, cancellations, returns, refunds, payments, and account questions."
+    },
+    {
+      "tag": "track_order",
+      "patterns": [
+        "where is my order",
+        "track my order",
+        "what is my order status",
+        "my package has not arrived",
+        "where is my parcel",
+        "check my delivery status",
+        "when will my order arrive",
+        "track my shipment",
+        "has my order shipped",
+        "I want an update on my delivery"
+      ],
+      "response": "Please share your order ID, for example ORD1001."
+    },
+    {
+      "tag": "cancel_order",
+      "patterns": [
+        "cancel my order",
+        "I want to cancel my purchase",
+        "please stop my order",
+        "how do I cancel an order",
+        "I ordered by mistake",
+        "can I cancel before shipping",
+        "I do not want this order anymore",
+        "please cancel my recent purchase",
+        "help me cancel an order",
+        "I need to cancel my delivery"
+      ],
+      "response": "For this demo, cancellations are available from My Orders before an order ships. No order will be changed through this chat."
+    },
+    {
+      "tag": "return_item",
+      "patterns": [
+        "I want to return a product",
+        "how do I return my item",
+        "the product is damaged",
+        "I received the wrong item",
+        "the item does not fit",
+        "start a return",
+        "what is your return policy",
+        "can I send this product back",
+        "I received a broken product",
+        "I need help returning my purchase"
+      ],
+      "response": "Demo return policy: request a return within 7 days of delivery through My Orders → Return item. Keep the packaging and photos if the item arrived damaged."
+    },
+    {
+      "tag": "refund_status",
+      "patterns": [
+        "where is my refund",
+        "when will I get my money back",
+        "check my refund status",
+        "my refund has not arrived",
+        "how long does a refund take",
+        "I am waiting for my refund",
+        "has my refund been processed",
+        "the refund is delayed",
+        "when will the refund reach my bank",
+        "I have not received my money back"
+      ],
+      "response": "Demo refund policy: approved refunds usually take 5–7 business days. Check My Orders → Refund status for the demo workflow."
+    },
+    {
+      "tag": "payment_issue",
+      "patterns": [
+        "my payment failed",
+        "I was charged twice",
+        "money was deducted but the order failed",
+        "I cannot complete payment",
+        "my card was declined",
+        "UPI payment is not working",
+        "payment is stuck",
+        "I have a billing problem",
+        "I paid but did not get confirmation",
+        "checkout payment shows an error"
+      ],
+      "response": "Check whether your order appears in My Orders before retrying payment. For an unresolved charge, contact support with your transaction reference. Do not share your PIN, password, or full card details."
+    },
+    {
+      "tag": "account_help",
+      "patterns": [
+        "I forgot my password",
+        "I cannot log in",
+        "how do I reset my password",
+        "change my email address",
+        "my account is locked",
+        "help me access my account",
+        "update my phone number",
+        "I need to change my account details",
+        "the login page is not working",
+        "I cannot sign into my account"
+      ],
+      "response": "Use Forgot password on the login page to reset your password. To change your email or phone number, open Account settings."
+    },
+    {
+      "tag": "contact_agent",
+      "patterns": [
+        "I want to speak to a person",
+        "connect me to customer support",
+        "talk to a human",
+        "I need a support agent",
+        "can someone help me directly",
+        "transfer me to an agent",
+        "contact customer service",
+        "I want human support",
+        "let me speak to your team",
+        "I need a real person"
+      ],
+      "response": "This demo does not connect to a live agent. A real application would create a support ticket or transfer this conversation to your support team."
+    },
+    {
+      "tag": "goodbye",
+      "patterns": [
+        "bye",
+        "goodbye",
+        "thanks",
+        "thank you",
+        "that is all",
+        "thanks for your help",
+        "see you later",
+        "have a nice day",
+        "you answered my question",
+        "nothing else thanks"
+      ],
+      "response": "You're welcome! Come back if you need more help."
+    }
+  ]
+}
